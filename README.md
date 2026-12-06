@@ -1,4 +1,8 @@
-
+<p align="center">
+  <img src="docs/images/mm-bank-banner.jpg"
+       alt="M&M Bank - Your money. Your control."
+       width="100%">
+</p>
 # M&M BANK
 
 **A multi-application banking simulation ecosystem built with Java, Spring Boot and JavaScript.**
