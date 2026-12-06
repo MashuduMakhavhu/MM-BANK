@@ -193,3 +193,11 @@ GitHub: [MashuduMakhavhu](https://github.com/MashuduMakhavhu)
 
 
 
+
+## Live Demonstrations
+
+Watch the applications in action:
+
+- [ATM Interface — Watch Demo](https://youtube.com/shorts/oHSygWgIr-A)
+- [Mobile Banking App — Watch Demo](https://youtube.com/shorts/B6DbhPGcCnI)
+- [Staff Management Portal — Watch Demo](https://youtube.com/shorts/ttl516YvT2c)
